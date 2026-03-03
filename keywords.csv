@@ -1,0 +1,148 @@
+# Phishing Keywords List
+# Format: keyword,score
+# Keywords should be lowercase. Scores are integers.
+
+# --- Tier 1: Critical Threat Indicators (High Probability) ---
+unauthorized access,10
+credential check,9
+account will be locked,9
+account lockout,9
+suspicious activity,8
+account suspended,8
+deactivated,8
+confirm identity,8
+verify your identity,8
+re-authenticate,8
+security alert,8
+did not authorize this transaction, 8 
+did not authorize, 6 
+successfully purchased for, 5
+invoice for your purchase, 5
+
+# --- Tier 2: Corporate IT Spear-Phishing ---
+action required,7
+session has expired,7
+authentication token,6
+immediate action required,6
+maintain access,5
+it helpdesk,5
+shared drives,4
+system upgrade,4
+attached document,6
+find attached,5
+download,5
+document here,4
+detailed invoice,5
+zip file,7
+
+
+# --- Tier 3: Time Constraints & Urgency ---
+within 24 hours,6
+within the next,5
+immediately,5
+final notice,5
+failure to,4
+
+# --- Tier 4: Financial & E-commerce Scams ---
+payment failed,7
+update billing,7
+bank account,6
+credit card,6
+invoice attached,5
+lottery,6
+winner,5
+request a refund, 5
+to cancel this order, 5 
+please call, 3
+amount due,6
+late fees,7
+payment expected,6
+business days,4
+
+# --- Tier 5: Suspicious Actions (Phrases, not single words) ---
+verify account,7
+password expiration,7
+update password,7
+login details,6
+click here to,5
+update details,5
+verify email,4
+copy and paste,3
+
+# --- Trust Factors (General Negative Scores) ---
+# Note: Strong anti-phishing warnings are handled by analyzer.py rules, not here.
+privacy policy,-2
+unsubscribe,-2
+opt-out,-1
+security tips,-2
+
+# --- Tier 6: Cumulative Risk (Low-Weight Single Words) ---
+# These won't trigger an alert on their own, but they add up quickly
+# if a scammer uses many of them in one email.
+urgent,3
+verify,2
+account,2
+login,2
+password,2
+link,1
+click,1
+update,2
+suspend,3
+bank,2
+invoice,2
+update details,5
+login,4
+bank,3
+it department,4
+click here,3
+click a link,3
+password,3
+update,2
+account,2
+verify,4
+email,1
+mailbox,2
+deactivate,4
+activity,3
+system,1
+security,3
+link,2
+click,2
+here,1
+disclose,6
+account information,5
+email and files,4
+expire,5 
+checking account, 3
+subscription, 2
+invoice, 2
+refund, 2
+purchase,4
+payment,3
+
+# --- Tier 7: Shipping & Logistics Scams ---
+failed delivery attempt,8
+redelivery fee,8
+holding your package,6
+reschedule your delivery,6
+returned to the sender,5
+attempted to deliver,5
+tracking portal,4
+
+
+# --- Trust Factors (General Negative Scores) ---
+# Indicators of legitimate vendor security alerts
+safely ignore this email,-15
+disregard this email,-15
+didn't request this code,-10
+if this was you,-10
+single-use code,-5
+privacy policy,-2
+unsubscribe,-2
+opt-out,-1
+please ignore this email,-15
+if you did not request this,-10
+if you made this request,-10
+will remain unchanged,-5
+
+

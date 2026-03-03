@@ -1,0 +1,92 @@
+//phishing
+
+From: Security Alert noreply-support@secure-update-alert-web.com
+To: user@example.com
+Subject: URGENT: Your account has been temporarily restricted
+
+Dear Customer,
+
+We have detected unusual login activity on your account from an unrecognized device in Russia. For your protection, we have temporarily restricted your account access.
+
+To restore your access and prevent permanent suspension, you must verify your identity immediately.
+
+Please click the secure link below to verify your account details:
+Verify My Account Now
+
+If you do not verify your information within 24 hours, your account will be permanently closed.
+
+Sincerely,
+The Fraud Protection Team
+
+
+
+
+From: Billing Department billing@order-receipts-online.net
+To: user@example.com
+Subject: Thank you for your order! Invoice984729
+
+Hi there,
+
+Thank you for your recent purchase of the Ultra-Pro Gaming Laptop ($2,499.00).
+
+Your credit card has been charged, and your order will ship to the address on file within 2 business days.
+
+If you did NOT authorize this transaction, or if you need to cancel this order, please click the link below to dispute the charge immediately:
+Cancel or Dispute This Order
+
+Thank you for your business!
+
+
+
+Hello Team,
+
+We are migrating our employee portal to a new server tonight. To ensure your shared drives and emails sync correctly, you must log in and confirm your settings.
+
+Please connect to the temporary staging server here:
+http://192.168.1.150/auth/login.php
+
+Thank you,
+IT Helpdesk
+
+
+
+
+
+//legitimate
+From: Security & Fraud alerts@nationalbank.com
+To: john.doe@example.com
+Subject: New login from an unrecognized device
+
+Dear John Doe,
+
+We noticed a new sign-in to your National Bank account from a Mac device in Chicago, IL on February 24, 2026.
+
+If this was you, you don't need to do anything.
+
+If you do not recognize this activity, please secure your account immediately. Do not click any links if you are unsure. Instead, open your National Bank mobile app or type www.nationalbank.com directly into your browser and log in to review your recent security activity.
+
+If you need assistance, please call the number on the back of your debit card.
+
+Thank you,
+National Bank Security Team
+
+
+
+//Phishing email
+Subject: ACTION REQUIRED: Your account will be suspended in 24 hours
+Body:
+Dear Customer,
+
+We have detected unusual login activity on your account. To protect your security, we will suspend your account access within 24 hours unless you verify your identity.
+
+Please click the link below to log in and confirm your details:
+http://secure-login-verify-account-update.example.com/login
+
+Failure to verify will result in permanent account deletion.
+
+Sincerely,
+The Security Team
+
+
+
+//testing phishing email
